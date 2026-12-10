@@ -1,1 +1,2 @@
 This is a sample text created to demonstrate github working!
+Now i want to add a new line.. // version 2
